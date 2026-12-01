@@ -1,7 +1,5 @@
 # GDOT-Net: Modeling Multi-Modal Brain Connectome for Brain Disorder Diagnosis via Graph Diffusion Optimal Transport Network
 
-###  :eyes:This work was accepted by Recomb 2026!!!
-
 ![Overview](img/framework_V2.jpg)
 
 
