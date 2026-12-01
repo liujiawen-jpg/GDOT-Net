@@ -37,7 +37,6 @@ Run the toy_example.ipynb.:eyes:
 ![Visual1](img/explnation_experiment.jpg)
 ![Visual2](img/ablation_study_2.jpg)
 
-![Visual1](img/NGA.jpg)
 
 ## Notion
 
